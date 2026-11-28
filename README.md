@@ -153,6 +153,45 @@ Config → Slurm Scripts → vLLM Server → Qwen Models (4B–32B)
 
 ---
 
+### 🧾 Auditor — AI Accounting-Close Agent
+
+> AI staff accountant for the monthly close, built with a 4-person team at **Cal Hacks 13.0** (UC Berkeley).
+
+```
+Bank Transaction → Code Matcher → Claude Agent + Moss Retrieval → Controls Engine (8 rules)
+    → Auto-Post if under $5K and every rule passes
+    → else Controller Dashboard → Approve / Return → Sign Period
+```
+
+**Stack:** `React` `TypeScript` `Vite` `Convex` `Claude Sonnet 4.5` `Tailwind CSS` `Vitest` `FastAPI` `Vercel`
+
+- Built the human-in-the-loop controller dashboard (~**98%** of the frontend): evidence view, review inbox, period sign-off and a voice Q&A drawer
+- Engineered a real-time data layer on Convex live subscriptions with typed contracts for **12 APIs** and reconnect/retry states
+- Wrote **151 tests** (Vitest + React Testing Library) covering approval preflight checks, server refusals and cited voice answers
+
+**Links:** [Live Demo](https://auditor-nine-ecru.vercel.app) · [Code](https://github.com/Christopher4113/Auditor)
+
+---
+
+### 🔥 Way Out — AI Voice Agent for Wildfire Evacuation
+
+> Calls every home in an evacuation zone at once and matches people who can't leave on their own to a ride, built in 24 hours with a 4-person team at **SunHacks** (ASU).
+
+```
+Zone Goes to SET → AI Voice Agent Calls Every Home → Live Census (MongoDB Atlas)
+    → Dispatch Plan by Fire Deadline → Driver Accepts → Resident Called Back
+```
+
+**Stack:** `Python` `FastAPI` `MongoDB Atlas` `Next.js` `MapLibre GL` `Docker` `Caddy` `Vultr` `Gemini` `Cartesia`
+
+- Built the **40-persona** evaluation dataset (Python, ground-truth labels, edge cases) behind the agent's honesty evals: **620/620** turns passed
+- Designed the simulation inputs from Census ACS data and a real fire timeline: **91% vs 48%** of riders picked up in time vs today's 911 queue (simulated)
+- Brought the platform live on Vultr + MongoDB Atlas on day one and redesigned the Next.js dispatcher console with a custom terrain basemap
+
+**Links:** [Live App](https://way-out-git-develop-yash-chardes-projects.vercel.app) · [Code](https://github.com/Yash-Charde/way-out)
+
+---
+
 ## 🎓 Education
 
 | Degree | Institution | GPA | Year |
